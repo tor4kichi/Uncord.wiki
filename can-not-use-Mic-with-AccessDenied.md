@@ -10,10 +10,10 @@ Windows10のストアアプリはユーザーのプライバシー設定によ�
 1. Windowsの「設定」アプリを表示します。
 2. 「プライバシー」を選択
 
-![設定ページ](wiki/images/MicAccessDenied_SettingsPage.png)
+![設定ページ](images/MicAccessDenied_SettingsPage.png)
 
 3. 「マイク」を選択
 4. 「アプリがマイクを使うことを許可する」をオンに切り替える
 5. 「Uncord」のマイク許可をオンに切り替える
 
-![マイクのプライバシーページ](wiki/images/MicAccessDenied_MicPrivacy.png)
+![マイクのプライバシーページ](images/MicAccessDenied_MicPrivacy.png)
